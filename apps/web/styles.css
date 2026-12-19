@@ -1678,6 +1678,12 @@ select {
 .poseidon-symbol { font-size: 34px; line-height: 1; }
 @media(max-width:620px) { .poseidon-art { height: 300px; } .poseidon-visual { inset: 26px 28px; } .poseidon-visual strong { font-size: 36px; } }
 
+.tesseract-art { background: #101828; color: #c7d2fe; height: 280px; }
+.tesseract-visual { position: absolute; inset: 30px 34px; }
+.tesseract-visual strong { display: block; font-size: 40px; font-weight: 500; line-height: 1.05; letter-spacing: -.055em; margin: 23px 0; }
+.tesseract-symbol { font-size: 34px; line-height: 1; }
+@media(max-width:620px) { .tesseract-art { height: 300px; } .tesseract-visual { inset: 26px 28px; } .tesseract-visual strong { font-size: 36px; } }
+
 .diy-row { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px 24px; margin-top:20px; padding:16px 20px; border:1px solid currentColor; border-color:rgba(127,127,127,.3); border-radius:16px; }
 .diy-row .eyebrow { margin:0; }
 .diy-links { display:flex; flex-wrap:wrap; gap:10px; }
